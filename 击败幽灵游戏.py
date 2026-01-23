@@ -69,4 +69,5 @@ if your_blood>Ghost_blood:
 if your_blood<Ghost_blood:
     print("游戏失败")
 if your_blood==Ghost_blood:
+
     print("游戏平局")
